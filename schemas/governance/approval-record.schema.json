@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "approval_type",
+    "requested_by",
+    "approver",
+    "approval_scope",
+    "decision"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "approval_type": {
+      "type": "string"
+    },
+    "requested_by": {
+      "type": "string"
+    },
+    "approver": {
+      "type": "string"
+    },
+    "approval_scope": {
+      "type": "string"
+    },
+    "linked_pr": {
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "approve",
+        "edit",
+        "reject",
+        "hold",
+        "pending"
+      ]
+    },
+    "conditions": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string"
+    }
+  }
+}

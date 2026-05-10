@@ -1,0 +1,18 @@
+# Local-only inputs
+raw/
+local/
+quarantine/
+tmp/
+*.local.md
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
